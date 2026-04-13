@@ -1,30 +1,31 @@
-# Task Manager API
+# Task Manager API 🚀
 
-A simple REST API for managing personal tasks using Node.js and Express.
+A simple RESTful API built using Node.js and Express.js to manage tasks efficiently.
 
-## Features
-
-- Create a task
+## 📌 Features
+- Create a new task
 - Get all tasks
-- Get a single task by ID
-- Update a task
-- Mark a task as done
-- Delete a task
-- Filter tasks by status
-- Sort tasks by creation time
-- Proper validation and error handling
-- 405 Method Not Allowed for unsupported methods on valid routes
+- Update task
+- Delete task
 
-## Tech Stack
-
+## 🛠 Tech Stack
 - Node.js
 - Express.js
 
-## Installation and Run
+## 📂 Project Structure
+- server.js → Main server file
+- package.json → Dependencies and scripts
 
-1. Open terminal inside the project folder
-2. Run:
+## ▶️ How to Run
+1. Clone the repo
+2. Run: npm install
+3. Start server: node server.js
 
-```bash
-npm install
-npm start
+## 📡 API Endpoints
+- GET /tasks → Get all tasks
+- POST /tasks → Create task
+- PUT /tasks/:id → Update task
+- DELETE /tasks/:id → Delete task
+
+## 👨‍💻 Author
+Suryansh Pandey
